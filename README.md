@@ -1,2 +1,2 @@
-# agent-template
-Template com regras de codificação para agentes
+# Agent Template
+Template with coding guidelines for agents
